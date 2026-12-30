@@ -1,0 +1,11 @@
+RandomForest,GradientBoosting,LinearSVM
+balance,poutcome_success,job_student
+age,balance,poutcome_success
+day,day,month_mar
+poutcome_success,age,month_oct
+campaign,contact_unknown,month_dec
+pdays,pdays,month_sep
+contact_unknown,campaign,month_apr
+contact_cellular,month_apr,month_jan
+previous,month_mar,month_nov
+housing_no,month_jun,month_aug
