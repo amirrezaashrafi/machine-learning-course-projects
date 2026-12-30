@@ -41,7 +41,7 @@ Follow the dataset instructions for the project you want to run. From that proje
     └── 04-bank-term-deposit-prediction/
 ~~~
 
-Each project contains a README, a notebook, and selected aggregate figures under `results/`. The bank project also contains the original aggregate CSV exports. Figures and tables in the result sections come from the coursework. Raw datasets, face images and reconstructions, saved notebook outputs, assignment materials, submission reports, and working copies are omitted.
+Each notebook retains coursework metrics and figures. Selected figures and the bank project’s aggregate CSV exports also appear under `results/`. Dataset records, face images and reconstructions, and stale outputs are omitted.
 
 ## Validation
 
@@ -49,4 +49,4 @@ The notebooks were tested in a fresh Python 3.11 environment using the shared re
 
 ## Author
 
-Amirreza Ashrafi · [GitHub](https://github.com/amirrezaashrafi)
+Amirreza Ashrafi · [GitHub](https://github.com/amirrezaashrafi) · [Deep Learning coursework](https://github.com/amirrezaashrafi/deep-learning-course-projects)

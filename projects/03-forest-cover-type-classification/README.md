@@ -17,7 +17,7 @@ The workflow compares k-nearest neighbors across values of k, decision trees acr
 | Decision tree | Maximum depth 20 | 89.90% | 0.8442 |
 | LDA | Standardized features | 68.53% | 0.5032 |
 
-The notebook also reports per-class precision and recall, weighted averages, and confusion matrices. Macro F1 weights each class equally and exposes performance on rare classes. Historical LDA undersampling output used different evaluation set sizes than the main comparison, so its scores are excluded from the table. The random split estimates performance within this dataset. Transfer to new geographic areas was outside the experiment.
+The notebook also reports per-class precision and recall, weighted averages, and confusion matrices. Macro F1 weights each class equally and exposes performance on rare classes. The saved LDA undersampling run used a different evaluation split. Rerun the undersampling cells to evaluate on the current split. The random split estimates performance within this dataset. Transfer to new geographic areas was outside the experiment.
 
 ![Original k-nearest-neighbor confusion matrix on the test split](results/knn-test-confusion-matrix.png)
 

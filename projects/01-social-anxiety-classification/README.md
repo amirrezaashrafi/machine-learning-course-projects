@@ -17,7 +17,7 @@ The classifiers are scikit-learn logistic regression, Gaussian naive Bayes, a li
 | SGD classifier | 93.68% | | |
 | NumPy logistic regression | 93% (rounded in the saved report) | | |
 
-The notebook reports precision, recall, and F1 for the logistic regression and naive Bayes models. ROC AUC and log loss for scikit-learn logistic regression are from a separate fit with the SAG solver. The test split contained 356 higher-score cases out of 2,200, so overall accuracy can mask missed cases. The NumPy model had 0.71 recall on that class in the saved run. The experiment used a single coursework split. Dataset sampling provenance and clinical validity were outside the study.
+The notebook reports precision, recall, and F1 for the logistic regression and naive Bayes models. ROC AUC and log loss for scikit-learn logistic regression are from a separate fit with the SAG solver. The test split contained 356 higher-score cases out of 2,200, so overall accuracy can mask missed cases. The NumPy model had 0.71 recall on that class in the saved run. The experiment used a single coursework split. The scores measure how well the models predict the dataset’s thresholded anxiety score. The dataset’s sampling provenance and clinical validity were outside the study.
 
 ![Original training loss curves for three gradient descent learning rates](results/gradient-descent-learning-curves.png)
 

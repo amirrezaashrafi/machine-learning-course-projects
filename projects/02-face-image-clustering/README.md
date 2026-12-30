@@ -12,7 +12,7 @@ The experiments sweep the number of K-means clusters, examine silhouettes across
 
 - Retaining 90% of variance required **88** PCA components.
 - On centered pixels, K-means with two clusters had a silhouette of **0.1166** in the reported cluster-count comparison. Using 10 PCA components and four clusters, the silhouette was **0.1307** and centered-pixel reconstruction MSE was **0.00818**.
-- In the 88-component GMM sweep, BIC selected **3** components and AIC selected **17**. The broader GMM sweep's lowest recorded BIC came from the 40-component PCA representation with three diagonal-covariance mixture components.
+- In the 88-component GMM sweep, BIC selected **3** components and AIC selected **17**. The exploratory sweep reports BIC for each PCA representation.
 
 ![Original K-means inertia and silhouette plotted against the number of clusters](results/kmeans-inertia-and-silhouette.png)
 
@@ -20,4 +20,4 @@ The experiments sweep the number of K-means clusters, examine silhouettes across
 
 ## Run
 
-Install the [shared dependencies](../../README.md#getting-started), start JupyterLab in this project directory, and run [face-image-clustering.ipynb](face-image-clustering.ipynb) from top to bottom. The loader downloads and caches LFW on first use. The PCA and clustering sweeps can take several minutes. The notebook generates faces, eigenfaces, and reconstructions locally. The tracked figures contain aggregate curves.
+Install the [shared dependencies](../../README.md#getting-started), start JupyterLab in this project directory, and run [face-image-clustering.ipynb](face-image-clustering.ipynb) from top to bottom. The loader downloads and caches LFW on first use. The PCA and clustering sweeps can take several minutes. The notebook generates faces, eigenfaces, and reconstructions locally. The saved notebook outputs and tracked figures show aggregate results.
